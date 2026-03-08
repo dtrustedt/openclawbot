@@ -1,0 +1,27 @@
+mode: paper
+live_trading: false
+confirm_live_required: true
+base_url: https://api.mexc.com
+ws_public_url: wss://contract.mexc.com/edge
+recv_window_header: Recv-Window
+recv_window_ms: 5000
+max_effective_leverage: 3
+allow_cross_margin: false
+max_open_positions: 1
+risk_per_trade: 0.003
+daily_max_loss: 0.02
+max_consecutive_losses: 3
+loss_cooldown_minutes: 60
+drawdown_kill_switch: 0.12
+spread_bps_limit: 8
+depth_min_notional: 3000
+volatility_floor: 0.001
+volatility_ceiling: 0.03
+funding_abs_limit: 0.0006
+edge_safety_multiple: 1.25
+slippage_bps: 3
+default_timeframes: ["1m", "5m", "15m"]
+data_dir: data
+db_path: data/mexc_bot.sqlite
+reports_dir: reports
+candidate_symbols: ["ETH_USDT", "XRP_USDT", "XUI_USDT", "SUI_USDT"]
